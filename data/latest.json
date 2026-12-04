@@ -1,9 +1,9 @@
 {
   "date": "2026-12-04",
-  "updated": "2026-12-03T21:04:54.993Z",
+  "updated": "2026-12-04T10:44:08.456Z",
   "fx": {
-    "TWD": 32.954,
-    "JPY": 160.86
+    "TWD": 32.939,
+    "JPY": 160.74
   },
   "items": {
     "518861": {
@@ -77,12 +77,12 @@
             "url": "https://snkrdunk.com/apparels/146897",
             "currency": "JPY",
             "date": "2026-12-04",
-            "fetchedAt": "2026-12-03T21:04:54.993Z",
+            "fetchedAt": "2026-12-04T10:44:08.456Z",
             "stale": false
           },
           {
             "metric": "psa10",
-            "price": 339800,
+            "price": 333333,
             "kind": "listing",
             "label": "PSA10 最低掛價",
             "condition": "PSA10 鑑定卡",
@@ -92,7 +92,7 @@
             "url": "https://snkrdunk.com/apparels/146897",
             "currency": "JPY",
             "date": "2026-12-04",
-            "fetchedAt": "2026-12-03T21:04:54.993Z",
+            "fetchedAt": "2026-12-04T10:44:08.456Z",
             "stale": false
           },
           {
@@ -226,7 +226,7 @@
             "url": "https://snkrdunk.com/apparels/882798",
             "currency": "JPY",
             "date": "2026-12-04",
-            "fetchedAt": "2026-12-03T21:04:54.993Z",
+            "fetchedAt": "2026-12-04T10:44:08.456Z",
             "stale": false
           }
         ],
@@ -251,21 +251,21 @@
       "prices": [
         [
           "Normal",
-          65.17,
+          65.53,
           null
         ]
       ],
       "usdQuote": {
         "source": "tcgplayer",
         "printing": "Normal",
-        "price": 65.17,
+        "price": 65.53,
         "url": "https://www.tcgplayer.com/product/704148",
         "date": "2026-12-04",
-        "fetchedAt": "2026-12-03T21:04:54.993Z",
+        "fetchedAt": "2026-12-04T10:44:08.456Z",
         "stale": false
       },
       "sub": "Normal",
-      "market": 65.17,
+      "market": 65.53,
       "low": null,
       "prev": 65.17,
       "spark": [
@@ -298,7 +298,7 @@
         64.56,
         64.56,
         65.17,
-        65.17
+        65.53
       ],
       "comparisons": {
         "quotes": [
@@ -315,7 +315,7 @@
             "url": "https://snkrdunk.com/apparels/883008",
             "currency": "JPY",
             "date": "2026-12-04",
-            "fetchedAt": "2026-12-03T21:04:54.993Z",
+            "fetchedAt": "2026-12-04T10:44:08.456Z",
             "stale": false
           }
         ],
@@ -389,7 +389,7 @@
         "quotes": [
           {
             "metric": "sealed",
-            "price": 14700,
+            "price": 14450,
             "kind": "listing",
             "label": "新品最低掛價（1個）",
             "variant": "1個",
@@ -400,7 +400,7 @@
             "url": "https://snkrdunk.com/apparels/893600",
             "currency": "JPY",
             "date": "2026-12-04",
-            "fetchedAt": "2026-12-03T21:04:54.993Z",
+            "fetchedAt": "2026-12-04T10:44:08.456Z",
             "stale": false
           }
         ],
@@ -553,11 +553,11 @@
             "key": "snkrdunk:846048:1個",
             "url": "https://snkrdunk.com/apparels/846048",
             "currency": "JPY",
-            "price": 6950,
+            "price": 7000,
             "kind": "listing",
             "label": "新品最低掛價（1個）",
             "variant": "1個",
-            "fetchedAt": "2026-12-03T21:04:54.993Z",
+            "fetchedAt": "2026-12-04T10:44:08.456Z",
             "date": "2026-12-04",
             "stale": false
           },
@@ -571,7 +571,7 @@
             "label": "取引相場參考價",
             "sourceUpdated": "2026-12-02",
             "priceAsOf": "2026-12",
-            "fetchedAt": "2026-12-03T21:04:54.993Z",
+            "fetchedAt": "2026-12-04T10:44:08.456Z",
             "date": "2026-12-04",
             "stale": false
           }
@@ -641,7 +641,7 @@
           7190,
           7100,
           7000,
-          6950
+          7000
         ]
       },
       "date": "2026-12-04"
@@ -712,11 +712,11 @@
             "key": "snkrdunk:881421:1個",
             "url": "https://snkrdunk.com/apparels/881421",
             "currency": "JPY",
-            "price": 17300,
+            "price": 17500,
             "kind": "listing",
             "label": "新品最低掛價（1個）",
             "variant": "1個",
-            "fetchedAt": "2026-12-03T21:04:54.993Z",
+            "fetchedAt": "2026-12-04T10:44:08.456Z",
             "date": "2026-12-04",
             "stale": false
           },
@@ -734,7 +734,7 @@
             "date": "2026-10-28",
             "stale": true,
             "error": "PRICE BASE 找不到與文章標題相符的當期相場",
-            "attemptedAt": "2026-12-03T21:04:54.993Z"
+            "attemptedAt": "2026-12-04T10:44:08.456Z"
           }
         },
         "historyChoices": [
@@ -804,7 +804,7 @@
           16800,
           16800,
           17000,
-          17300
+          17500
         ]
       },
       "date": "2026-12-04"
