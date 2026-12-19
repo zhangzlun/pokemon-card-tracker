@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-18",
-  "updated": "2026-12-18T00:52:32.933Z",
+  "date": "2026-12-19",
+  "updated": "2026-12-19T00:46:47.856Z",
   "fx": {
-    "TWD": 33.085,
-    "JPY": 161.56
+    "TWD": 33.116,
+    "JPY": 161.7
   },
   "items": {
     "518861": {
@@ -18,21 +18,20 @@
       "prices": [
         [
           "Normal",
-          873.97,
+          863.17,
           700
         ]
       ],
       "usdQuote": {
         "source": "tcgcsv",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "stale": false
       },
       "sub": "Normal",
-      "market": 873.97,
+      "market": 863.17,
       "low": 700,
       "prev": 873.97,
       "spark": [
-        932.09,
         932.09,
         932.09,
         927.05,
@@ -61,13 +60,14 @@
         896.73,
         896.73,
         873.97,
-        873.97
+        873.97,
+        863.17
       ],
       "comparisons": {
         "quotes": [
           {
             "metric": "a",
-            "price": 139999,
+            "price": 145000,
             "kind": "listing",
             "label": "A 等級最低掛價",
             "condition": "未鑑定單卡・A",
@@ -76,13 +76,13 @@
             "name": "SNKRDUNK",
             "url": "https://snkrdunk.com/apparels/146897",
             "currency": "JPY",
-            "date": "2026-12-18",
-            "fetchedAt": "2026-12-18T00:52:32.933Z",
+            "date": "2026-12-19",
+            "fetchedAt": "2026-12-19T00:46:47.856Z",
             "stale": false
           },
           {
             "metric": "psa10",
-            "price": 366000,
+            "price": 359800,
             "kind": "listing",
             "label": "PSA10 最低掛價",
             "condition": "PSA10 鑑定卡",
@@ -91,8 +91,8 @@
             "name": "SNKRDUNK",
             "url": "https://snkrdunk.com/apparels/146897",
             "currency": "JPY",
-            "date": "2026-12-18",
-            "fetchedAt": "2026-12-18T00:52:32.933Z",
+            "date": "2026-12-19",
+            "fetchedAt": "2026-12-19T00:46:47.856Z",
             "stale": false
           },
           {
@@ -152,7 +152,7 @@
           }
         ]
       },
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     "704143": {
       "pid": 704143,
@@ -166,21 +166,20 @@
       "prices": [
         [
           "Normal",
-          115.38,
+          115.83,
           105
         ]
       ],
       "usdQuote": {
         "source": "tcgcsv",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "stale": false
       },
       "sub": "Normal",
-      "market": 115.38,
+      "market": 115.83,
       "low": 105,
-      "prev": 119.93,
+      "prev": 115.38,
       "spark": [
-        105.8,
         110.58,
         106.36,
         98.92,
@@ -209,7 +208,8 @@
         120.78,
         125.2,
         119.93,
-        115.38
+        115.38,
+        115.83
       ],
       "comparisons": {
         "quotes": [
@@ -225,8 +225,8 @@
             "name": "SNKRDUNK",
             "url": "https://snkrdunk.com/apparels/882798",
             "currency": "JPY",
-            "date": "2026-12-18",
-            "fetchedAt": "2026-12-18T00:52:32.933Z",
+            "date": "2026-12-19",
+            "fetchedAt": "2026-12-19T00:46:47.856Z",
             "stale": false
           }
         ],
@@ -235,9 +235,9 @@
       },
       "comparisonLookup": {
         "status": "matched",
-        "date": "2026-12-18"
+        "date": "2026-12-19"
       },
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     "704148": {
       "pid": 704148,
@@ -260,16 +260,15 @@
         "printing": "Normal",
         "price": 69.86,
         "url": "https://www.tcgplayer.com/product/704148",
-        "date": "2026-12-18",
-        "fetchedAt": "2026-12-18T00:52:32.933Z",
+        "date": "2026-12-19",
+        "fetchedAt": "2026-12-19T00:46:47.856Z",
         "stale": false
       },
       "sub": "Normal",
       "market": 69.86,
       "low": null,
-      "prev": 70.02,
+      "prev": 69.86,
       "spark": [
-        62.52,
         62.52,
         62.52,
         62.52,
@@ -298,6 +297,7 @@
         69.86,
         70.02,
         70.02,
+        69.86,
         69.86
       ],
       "comparisons": {
@@ -314,8 +314,8 @@
             "name": "SNKRDUNK",
             "url": "https://snkrdunk.com/apparels/883008",
             "currency": "JPY",
-            "date": "2026-12-18",
-            "fetchedAt": "2026-12-18T00:52:32.933Z",
+            "date": "2026-12-19",
+            "fetchedAt": "2026-12-19T00:46:47.856Z",
             "stale": false
           }
         ],
@@ -324,9 +324,9 @@
       },
       "comparisonLookup": {
         "status": "matched",
-        "date": "2026-12-18"
+        "date": "2026-12-19"
       },
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     "704171": {
       "pid": 704171,
@@ -340,21 +340,20 @@
       "prices": [
         [
           "Normal",
-          60.02,
+          61.14,
           53
         ]
       ],
       "usdQuote": {
         "source": "tcgcsv",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "stale": false
       },
       "sub": "Normal",
-      "market": 60.02,
+      "market": 61.14,
       "low": 53,
-      "prev": 60.21,
+      "prev": 60.02,
       "spark": [
-        63.45,
         63.12,
         62.27,
         57.28,
@@ -383,13 +382,14 @@
         64.16,
         63.71,
         60.21,
-        60.02
+        60.02,
+        61.14
       ],
       "comparisons": {
         "quotes": [
           {
             "metric": "sealed",
-            "price": 14750,
+            "price": 16830,
             "kind": "listing",
             "label": "新品最低掛價（1個）",
             "variant": "1個",
@@ -399,8 +399,8 @@
             "name": "SNKRDUNK",
             "url": "https://snkrdunk.com/apparels/893600",
             "currency": "JPY",
-            "date": "2026-12-18",
-            "fetchedAt": "2026-12-18T00:52:32.933Z",
+            "date": "2026-12-19",
+            "fetchedAt": "2026-12-19T00:46:47.856Z",
             "stale": false
           }
         ],
@@ -409,9 +409,9 @@
       },
       "comparisonLookup": {
         "status": "matched",
-        "date": "2026-12-18"
+        "date": "2026-12-19"
       },
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     "704186": {
       "pid": 704186,
@@ -425,21 +425,20 @@
       "prices": [
         [
           "Normal",
-          164.44,
+          166.72,
           158
         ]
       ],
       "usdQuote": {
         "source": "tcgcsv",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "stale": false
       },
       "sub": "Normal",
-      "market": 164.44,
+      "market": 166.72,
       "low": 158,
-      "prev": 168.76,
+      "prev": 164.44,
       "spark": [
-        191.89,
         188.4,
         187.48,
         189.4,
@@ -468,7 +467,8 @@
         169.59,
         168.62,
         168.76,
-        164.44
+        164.44,
+        166.72
       ],
       "comparisons": {
         "quotes": [],
@@ -483,9 +483,9 @@
       },
       "comparisonLookup": {
         "status": "matched",
-        "date": "2026-12-18"
+        "date": "2026-12-19"
       },
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     "709110": {
       "pid": 709110,
@@ -499,21 +499,20 @@
       "prices": [
         [
           "Normal",
-          69.89,
+          69.69,
           61.58
         ]
       ],
       "usdQuote": {
         "source": "tcgcsv",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "stale": false
       },
       "sub": "Normal",
-      "market": 69.89,
+      "market": 69.69,
       "low": 61.58,
-      "prev": 70.15,
+      "prev": 69.89,
       "spark": [
-        83.64,
         84.03,
         83.39,
         83.03,
@@ -542,7 +541,8 @@
         73.29,
         72.25,
         70.15,
-        69.89
+        69.89,
+        69.69
       ],
       "japan": {
         "preferred": "snkrdunk",
@@ -553,12 +553,12 @@
             "key": "snkrdunk:846048:1個",
             "url": "https://snkrdunk.com/apparels/846048",
             "currency": "JPY",
-            "price": 6470,
+            "price": 6800,
             "kind": "listing",
             "label": "新品最低掛價（1個）",
             "variant": "1個",
-            "fetchedAt": "2026-12-18T00:52:32.933Z",
-            "date": "2026-12-18",
+            "fetchedAt": "2026-12-19T00:46:47.856Z",
+            "date": "2026-12-19",
             "stale": false
           },
           "pricebase": {
@@ -566,13 +566,13 @@
             "key": "pricebase:/useful/stormemeralda-box-market",
             "url": "https://price-base.com/useful/stormemeralda-box-market",
             "currency": "JPY",
-            "price": 6600,
+            "price": 6700,
             "kind": "reference",
             "label": "取引相場參考價",
-            "sourceUpdated": "2026-12-17",
+            "sourceUpdated": "2026-12-18",
             "priceAsOf": "2026-12",
-            "fetchedAt": "2026-12-18T00:52:32.933Z",
-            "date": "2026-12-18",
+            "fetchedAt": "2026-12-19T00:46:47.856Z",
+            "date": "2026-12-19",
             "stale": false
           }
         },
@@ -582,7 +582,7 @@
             "source": "snkrdunk",
             "label": "成交相場（1個）",
             "kind": "trades",
-            "fetchedDate": "2026-12-18",
+            "fetchedDate": "2026-12-19",
             "error": null
           },
           {
@@ -597,7 +597,7 @@
             "source": "pricebase",
             "label": "文章公布相場",
             "kind": "published",
-            "fetchedDate": "2026-12-18",
+            "fetchedDate": "2026-12-19",
             "error": null
           },
           {
@@ -610,9 +610,8 @@
         ],
         "historyErrors": {},
         "chartKey": "snkrdunk:846048:1個:trades",
-        "prev": 6800,
+        "prev": 6470,
         "spark": [
-          8650,
           8444,
           8150,
           7799,
@@ -641,10 +640,11 @@
           6800,
           6850,
           6800,
-          6470
+          6470,
+          6800
         ]
       },
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     "718620": {
       "pid": 718620,
@@ -658,21 +658,20 @@
       "prices": [
         [
           "Normal",
-          137.72,
+          137.05,
           135.01
         ]
       ],
       "usdQuote": {
         "source": "tcgcsv",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "stale": false
       },
       "sub": "Normal",
-      "market": 137.72,
+      "market": 137.05,
       "low": 135.01,
-      "prev": 144.96,
+      "prev": 137.72,
       "spark": [
-        153.23,
         152.15,
         151.92,
         151.32,
@@ -701,7 +700,8 @@
         145.13,
         149.01,
         144.96,
-        137.72
+        137.72,
+        137.05
       ],
       "japan": {
         "preferred": "snkrdunk",
@@ -712,12 +712,12 @@
             "key": "snkrdunk:881421:1個",
             "url": "https://snkrdunk.com/apparels/881421",
             "currency": "JPY",
-            "price": 18000,
+            "price": 17980,
             "kind": "listing",
             "label": "新品最低掛價（1個）",
             "variant": "1個",
-            "fetchedAt": "2026-12-18T00:52:32.933Z",
-            "date": "2026-12-18",
+            "fetchedAt": "2026-12-19T00:46:47.856Z",
+            "date": "2026-12-19",
             "stale": false
           },
           "pricebase": {
@@ -734,7 +734,7 @@
             "date": "2026-10-28",
             "stale": true,
             "error": "PRICE BASE 找不到與文章標題相符的當期相場",
-            "attemptedAt": "2026-12-18T00:52:32.933Z"
+            "attemptedAt": "2026-12-19T00:46:47.856Z"
           }
         },
         "historyChoices": [
@@ -743,7 +743,7 @@
             "source": "snkrdunk",
             "label": "成交相場（1個）",
             "kind": "trades",
-            "fetchedDate": "2026-12-18",
+            "fetchedDate": "2026-12-19",
             "error": null
           },
           {
@@ -773,9 +773,8 @@
           "pricebase": "文章沒有唯一、與商品相符的歷史圖表"
         },
         "chartKey": "snkrdunk:881421:1個:trades",
-        "prev": 18500,
+        "prev": 18000,
         "spark": [
-          19000,
           18000,
           18250,
           18050,
@@ -804,10 +803,11 @@
           18450,
           18300,
           18500,
-          18000
+          18000,
+          17980
         ]
       },
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     }
   }
 }
